@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:57:11Z",
+ "generated_at": "2026-12-07T16:17:01Z",
  "user": "devnishantt",
  "green": 4,
  "total": 6,
@@ -45,14 +45,14 @@
    "description": "Evidence-driven incident response API: closures need two independent approvals of the current SHA-256 evidence manifest. Fastify, Bun, D1.",
    "language": "TypeScript",
    "stars": 0,
-   "pushed_at": "2026-12-01T23:56:11Z",
+   "pushed_at": "2026-12-06T23:05:08Z",
    "latest": {
     "conclusion": "success",
     "sha": "2416ab5",
-    "at": "2026-12-01T23:53:24Z",
-    "seconds": 56,
-    "url": "https://github.com/devnishantt/aftermark/actions/runs/46773825637",
-    "workflow": "npm_and_yarn in /. for glob - Update #1746436719"
+    "at": "2026-12-06T23:05:11Z",
+    "seconds": 59,
+    "url": "https://github.com/devnishantt/aftermark/actions/runs/47713911348",
+    "workflow": "npm_and_yarn in /. for minimatch - Update #1761857696"
    },
    "history": [
     {
@@ -94,9 +94,17 @@
      "seconds": 56,
      "url": "https://github.com/devnishantt/aftermark/actions/runs/46773825637",
      "workflow": "npm_and_yarn in /. for glob - Update #1746436719"
+    },
+    {
+     "conclusion": "success",
+     "sha": "2416ab5",
+     "at": "2026-12-06T23:05:11Z",
+     "seconds": 59,
+     "url": "https://github.com/devnishantt/aftermark/actions/runs/47713911348",
+     "workflow": "npm_and_yarn in /. for minimatch - Update #1761857696"
     }
    ],
-   "pass_rate": 0.6
+   "pass_rate": 0.6667
   },
   {
    "repo": "Pactrail",
