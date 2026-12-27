@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T11:17:09Z",
+ "generated_at": "2026-12-27T11:27:44Z",
  "user": "devnishantt",
- "green": 4,
+ "green": 5,
  "total": 6,
  "repos": [
   {
@@ -257,14 +257,14 @@
    "description": "Hospital management REST API: JWT rotation, Redis token blacklist, rate limiting, uploads and email. TypeScript, Express 5, Prisma.",
    "language": "TypeScript",
    "stars": 0,
-   "pushed_at": "2026-12-10T05:53:21Z",
+   "pushed_at": "2026-12-26T23:48:32Z",
    "latest": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "sha": "cff1c72",
-    "at": "2026-12-22T05:34:56Z",
-    "seconds": 61,
-    "url": "https://github.com/devnishantt/Hospital-Management/actions/runs/50982090853",
-    "workflow": "npm_and_yarn in /. for mysql2 - Update #1811196097"
+    "at": "2026-12-26T23:48:35Z",
+    "seconds": 63,
+    "url": "https://github.com/devnishantt/Hospital-Management/actions/runs/52027100131",
+    "workflow": "npm_and_yarn in /. for axios - Update #1826026955"
    },
    "history": [
     {
@@ -330,9 +330,17 @@
      "seconds": 61,
      "url": "https://github.com/devnishantt/Hospital-Management/actions/runs/50982090853",
      "workflow": "npm_and_yarn in /. for mysql2 - Update #1811196097"
+    },
+    {
+     "conclusion": "success",
+     "sha": "cff1c72",
+     "at": "2026-12-26T23:48:35Z",
+     "seconds": 63,
+     "url": "https://github.com/devnishantt/Hospital-Management/actions/runs/52027100131",
+     "workflow": "npm_and_yarn in /. for axios - Update #1826026955"
     }
    ],
-   "pass_rate": 0.5
+   "pass_rate": 0.5556
   }
  ]
 }
