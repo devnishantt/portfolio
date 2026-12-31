@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T12:16:50Z",
+ "generated_at": "2026-12-31T12:43:59Z",
  "user": "devnishantt",
- "green": 6,
+ "green": 5,
  "total": 6,
  "repos": [
   {
@@ -63,12 +63,12 @@
    "stars": 0,
    "pushed_at": "2026-12-30T04:57:55Z",
    "latest": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "sha": "2416ab5",
-    "at": "2026-12-30T04:57:52Z",
-    "seconds": 68,
-    "url": "https://github.com/devnishantt/aftermark/actions/runs/52682802052",
-    "workflow": "npm_and_yarn in /. for minimatch - Update #1836358765"
+    "at": "2026-12-31T11:24:39Z",
+    "seconds": 43,
+    "url": "https://github.com/devnishantt/aftermark/actions/runs/52955824328",
+    "workflow": "npm_and_yarn in /. for glob - Update #1841516423"
    },
    "history": [
     {
@@ -134,9 +134,17 @@
      "seconds": 68,
      "url": "https://github.com/devnishantt/aftermark/actions/runs/52682802052",
      "workflow": "npm_and_yarn in /. for minimatch - Update #1836358765"
+    },
+    {
+     "conclusion": "failure",
+     "sha": "2416ab5",
+     "at": "2026-12-31T11:24:39Z",
+     "seconds": 43,
+     "url": "https://github.com/devnishantt/aftermark/actions/runs/52955824328",
+     "workflow": "npm_and_yarn in /. for glob - Update #1841516423"
     }
    ],
-   "pass_rate": 0.75
+   "pass_rate": 0.6667
   },
   {
    "repo": "Pactrail",
