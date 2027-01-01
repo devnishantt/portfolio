@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T12:43:59Z",
+ "generated_at": "2027-01-01T13:12:24Z",
  "user": "devnishantt",
- "green": 5,
+ "green": 6,
  "total": 6,
  "repos": [
   {
@@ -61,14 +61,14 @@
    "description": "Evidence-driven incident response API: closures need two independent approvals of the current SHA-256 evidence manifest. Fastify, Bun, D1.",
    "language": "TypeScript",
    "stars": 0,
-   "pushed_at": "2026-12-30T04:57:55Z",
+   "pushed_at": "2027-01-01T04:47:24Z",
    "latest": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "sha": "2416ab5",
-    "at": "2026-12-31T11:24:39Z",
-    "seconds": 43,
-    "url": "https://github.com/devnishantt/aftermark/actions/runs/52955824328",
-    "workflow": "npm_and_yarn in /. for glob - Update #1841516423"
+    "at": "2027-01-01T04:47:26Z",
+    "seconds": 53,
+    "url": "https://github.com/devnishantt/aftermark/actions/runs/53090337742",
+    "workflow": "npm_and_yarn in /. for @isaacs/nonrecursive-glob-match - Update #1844414419"
    },
    "history": [
     {
@@ -142,9 +142,17 @@
      "seconds": 43,
      "url": "https://github.com/devnishantt/aftermark/actions/runs/52955824328",
      "workflow": "npm_and_yarn in /. for glob - Update #1841516423"
+    },
+    {
+     "conclusion": "success",
+     "sha": "2416ab5",
+     "at": "2027-01-01T04:47:26Z",
+     "seconds": 53,
+     "url": "https://github.com/devnishantt/aftermark/actions/runs/53090337742",
+     "workflow": "npm_and_yarn in /. for @isaacs/nonrecursive-glob-match - Update #1844414419"
     }
    ],
-   "pass_rate": 0.6667
+   "pass_rate": 0.7
   },
   {
    "repo": "Pactrail",
